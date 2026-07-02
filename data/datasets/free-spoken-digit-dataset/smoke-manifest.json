@@ -1,0 +1,39 @@
+{
+  "source": "free-spoken-digit-dataset",
+  "source_url": "https://github.com/Jakobovski/free-spoken-digit-dataset",
+  "samples": [
+    {
+      "id": "fsdd-zero-jackson-0",
+      "audio_path": "data/datasets/free-spoken-digit-dataset/recordings/0_jackson_0.wav",
+      "language": "en",
+      "ground_truth": "zero",
+      "tags": [
+        "smoke",
+        "fsdd",
+        "digit"
+      ]
+    },
+    {
+      "id": "fsdd-one-jackson-0",
+      "audio_path": "data/datasets/free-spoken-digit-dataset/recordings/1_jackson_0.wav",
+      "language": "en",
+      "ground_truth": "one",
+      "tags": [
+        "smoke",
+        "fsdd",
+        "digit"
+      ]
+    },
+    {
+      "id": "fsdd-two-jackson-0",
+      "audio_path": "data/datasets/free-spoken-digit-dataset/recordings/2_jackson_0.wav",
+      "language": "en",
+      "ground_truth": "two",
+      "tags": [
+        "smoke",
+        "fsdd",
+        "digit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source": "google/fleurs",
+  "split_candidates": [
+    "validation",
+    "dev"
+  ],
+  "samples_per_language": 2,
+  "languages": [
+    {
+      "config": "en_us",
+      "language": "en"
+    },
+    {
+      "config": "cmn_hans_cn",
+      "language": "zh-CN"
+    }
+  ],
+  "samples": [
+    {
+      "id": "fleurs-en_us-01",
+      "audio_path": "data/datasets/fleurs-demo/en_us/fleurs-en_us-01.wav",
+      "language": "en",
+      "ground_truth": "When you call someone who is thousands of miles away, you are using a satellite.",
+      "tags": [
+        "demo",
+        "fleurs",
+        "en_us"
+      ]
+    },
+    {
+      "id": "fleurs-en_us-02",
+      "audio_path": "data/datasets/fleurs-demo/en_us/fleurs-en_us-02.wav",
+      "language": "en",
+      "ground_truth": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+      "tags": [
+        "demo",
+        "fleurs",
+        "en_us"
+      ]
+    },
+    {
+      "id": "fleurs-cmn_hans_cn-01",
+      "audio_path": "data/datasets/fleurs-demo/cmn_hans_cn/fleurs-cmn_hans_cn-01.wav",
+      "language": "zh-CN",
+      "ground_truth": "报告警告称，没有人能保证目前在伊拉克采取的任何行动能够阻止宗派战争、不断增长的暴力或走向混乱。",
+      "tags": [
+        "demo",
+        "fleurs",
+        "cmn_hans_cn"
+      ]
+    },
+    {
+      "id": "fleurs-cmn_hans_cn-02",
+      "audio_path": "data/datasets/fleurs-demo/cmn_hans_cn/fleurs-cmn_hans_cn-02.wav",
+      "language": "zh-CN",
+      "ground_truth": "因为远离大陆，哺乳动物无法长途跋涉而来，使得巨龟成为科隆群岛主要的食草动物。",
+      "tags": [
+        "demo",
+        "fleurs",
+        "cmn_hans_cn"
+      ]
+    }
+  ]
+}

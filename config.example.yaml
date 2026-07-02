@@ -1,0 +1,29 @@
+server:
+  listen: "127.0.0.1:8765"
+
+database:
+  path: ".voice-eval/eval.db"
+
+worker:
+  concurrency: 4
+  lease_seconds: 300
+  lease_extend_interval_seconds: 60
+  max_attempts: 3
+  claim_batch_size: 1
+
+provider_limits:
+  openai: 2
+  deepgram: 2
+
+reconciler:
+  interval_seconds: 2
+
+sweeper:
+  interval_seconds: 5
+
+audio:
+  cache_dir: ".voice-eval/cache/audio"
+  normalized_sample_rate: 24000
+  normalized_channels: 1
+  normalized_format: "s16le"
+

@@ -1,0 +1,47 @@
+{
+  "priority": 0,
+  "repetitions": 1,
+  "targets": [
+    {
+      "id": "openai-commit-500",
+      "provider": "openai",
+      "model": "gpt-realtime-whisper",
+      "api_key": "replace-with-openai-key",
+      "params": {
+        "commit_interval_ms": 500,
+        "chunk_ms": 100,
+        "delay": "low"
+      },
+      "pricing": {
+        "unit": "audio_minute",
+        "usd_per_unit": 0.017
+      }
+    },
+    {
+      "id": "deepgram-nova3-multi-300",
+      "provider": "deepgram",
+      "model": "nova-3",
+      "api_key": "replace-with-deepgram-key",
+      "params": {
+        "language": "multi",
+        "endpointing_ms": 300,
+        "interim_results": true,
+        "chunk_ms": 100
+      },
+      "pricing": {
+        "unit": "audio_minute",
+        "usd_per_unit": 0.0077
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "sample-001",
+      "audio_path": "/absolute/path/to/audio.wav",
+      "language": "en",
+      "ground_truth": "replace with the expected transcript",
+      "tags": ["demo"]
+    }
+  ]
+}
+

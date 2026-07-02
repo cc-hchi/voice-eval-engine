@@ -1,0 +1,22 @@
+.DS_Store
+
+# Local runtime state
+.voice-eval/
+config.yaml
+*.db
+*.db-shm
+*.db-wal
+*.log
+design-qa.md
+
+# Generated local demo submit files contain machine-specific absolute paths.
+examples/submit-fleurs-demo.json
+examples/submit-fsdd-smoke.json
+
+# Frontend build/dependency output
+web/node_modules/
+web/dist/
+web/.vite/
+web/coverage/
+web/.npmrc
+web/AGENTS.md
